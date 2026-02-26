@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" spacing="10" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.lr1.HelloController">
+
+    <CheckBox fx:id="reverseBox" text="Обратная конвертация" />
+
+    <Label text="GLD -=- SLV" />
+    <TextField fx:id="gldField" prefHeight="25.0" prefWidth="128.0" />
+    <Button onAction="#convertGLD" text="Конвертировать" />
+
+    <Label text="BTC -=- ETH" />
+    <TextField fx:id="btcField" />
+    <Button onAction="#convertBTC" text="Конвертировать" />
+
+    <Label text="USD -=- RUB" />
+    <TextField fx:id="usdField" />
+    <Button onAction="#convertUSD" text="Конвертировать" />
+
+    <Label fx:id="resultLabel" textFill="#4b1b65">
+      <font>
+         <Font size="20.0" />
+      </font></Label>
+
+</VBox>
